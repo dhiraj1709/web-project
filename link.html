@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <style>
+           body{   
+            font-family:arial;
+           }
+           .container{
+            display: flex;
+            flex-wrap: wrap;
+           }
+           .product{
+            background: lightgreen;
+            margin: 10px;
+            padding: 20px;
+            text-align: center;
+            flex: 100%; /*mobile*/
+           }
+           @media(min-widht:600px){
+            .product{
+                flex:40%; /*tablet*/
+            }
+        }
+            @media(min-width:900px){
+                .product{
+                    flex:30%; /*desktop*/
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <h2 align="center">produts</h2>
+        <div class="container">
+            <div class="product">product 1</div>
+            <div class="product">product 2</div>
+            <div class="product">product 3</div>
+        </div>
+    </body>
+</html>
